@@ -7,6 +7,14 @@
 **Simulador 3D de camiones y buses para Android.** Conduce por montañas, trochas y vías dañadas, transporta carga pesada y recoge pasajeros en cuatro mapas enormes. Sin internet y sin anuncios.
 
 ### [⬇️ Descargar APK (39 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.11.0.apk)
+<img width="1920" height="1080" alt="264874" src="https://github.com/user-attachments/assets/b808d719-0161-47bc-828a-592c4731e7c9" />
+<img width="1920" height="1080" alt="264875" src="https://github.com/user-attachments/assets/aa3af997-9f15-4206-b3f7-aba3dc6151c1" />
+<img width="1920" height="1080" alt="264881" src="https://github.com/user-attachments/assets/b50b5b6f-3295-4ec4-b9a7-cd8a2585e7ad" />
+<img width="1920" height="1080" alt="264876" src="https://github.com/user-attachments/assets/9b6a2a1e-4b68-440e-ab4e-df716638985a" />
+<img width="1920" height="1080" alt="264879" src="https://github.com/user-attachments/assets/075281e3-d080-480c-94dd-99be4a616fa4" />
+<img width="1920" height="1080" alt="264880" src="https://github.com/user-attachments/assets/cfe4135b-8a2b-47b2-a7fd-fc069b252196" />
+<img width="1920" height="1080" alt="264877" src="https://github.com/user-attachments/assets/4903648d-453a-4998-b2b0-481db78433a4" />
+<img width="1920" height="1080" alt="264878" src="https://github.com/user-attachments/assets/6e12c4ff-9606-40de-8e7a-60824b0a98a8" />
 
 ## 🎮 Características
 
