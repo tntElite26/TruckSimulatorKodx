@@ -1,4 +1,4 @@
-# 🚛 Truck Simulator Kodx 1.11.0
+# 🚛 Truck Simulator Kodx 1.20.1
 
 
 <img width="1024" height="500" alt="264882" src="https://github.com/user-attachments/assets/d93efbb9-dc9c-4ab1-beb3-aff2c1d54f6d" />
@@ -6,7 +6,7 @@
 
 **Simulador 3D de camiones y buses para Android.** Conduce por montañas, trochas y vías dañadas, transporta carga pesada y recoge pasajeros en cuatro mapas enormes. Sin internet y sin anuncios.
 
-### [⬇️ Descargar APK (39 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.11.0.apk)
+### [⬇️ Descargar APK (49.7 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.20.1.apk)
 <img width="1920" height="1080" alt="264874" src="https://github.com/user-attachments/assets/b808d719-0161-47bc-828a-592c4731e7c9" />
 <img width="1920" height="1080" alt="264875" src="https://github.com/user-attachments/assets/aa3af997-9f15-4206-b3f7-aba3dc6151c1" />
 <img width="1920" height="1080" alt="264881" src="https://github.com/user-attachments/assets/b50b5b6f-3295-4ec4-b9a7-cd8a2585e7ad" />
