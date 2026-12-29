@@ -7,7 +7,7 @@
 <img width="1024" height="500" alt="266594" src="https://github.com/user-attachments/assets/5c00c2d0-b12f-4738-aa67-3c621e2a2c44" />
 
 
-### [⬇️ Descargar APK (58 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.21.0.apk)
+### [⬇️ Descargar APK (55,4 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.21.0.apk)
 
 ## 🎮 Características
 
