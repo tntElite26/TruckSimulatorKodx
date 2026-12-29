@@ -1,38 +1,34 @@
-# 🚛 Truck Simulator Kodx 1.20.1
+# 🚛 Truck Simulator Kodx 1.21.0
+
+**Simulador 3D de camiones, buses y carros para Android.** Conduce por montañas, trochas y vías dañadas, transporta carga pesada y recoge pasajeros en ocho mapas enormes. Ahora también excavas con maquinaria pesada. Sin internet y sin anuncios.
+
+<img width="1920" height="1080" alt="266633" src="https://github.com/user-attachments/assets/7c07d63d-4ced-4e14-9365-f073e47e8ebe" />
+<img width="1920" height="1080" alt="266641" src="https://github.com/user-attachments/assets/08111e5d-58df-4a10-88b6-f1a9e5374478" />
+<img width="1024" height="500" alt="266594" src="https://github.com/user-attachments/assets/5c00c2d0-b12f-4738-aa67-3c621e2a2c44" />
 
 
-<img width="1024" height="500" alt="264882" src="https://github.com/user-attachments/assets/d93efbb9-dc9c-4ab1-beb3-aff2c1d54f6d" />
-<img width="512" height="512" alt="264872" src="https://github.com/user-attachments/assets/c5324edf-d722-4369-8098-cc4cc16d1704" />
-
-**Simulador 3D de camiones y buses para Android.** Conduce por montañas, trochas y vías dañadas, transporta carga pesada y recoge pasajeros en cuatro mapas enormes. Sin internet y sin anuncios.
-
-### [⬇️ Descargar APK (49.7 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.20.1.apk)
-<img width="1920" height="1080" alt="264874" src="https://github.com/user-attachments/assets/b808d719-0161-47bc-828a-592c4731e7c9" />
-<img width="1920" height="1080" alt="264875" src="https://github.com/user-attachments/assets/aa3af997-9f15-4206-b3f7-aba3dc6151c1" />
-<img width="1920" height="1080" alt="264881" src="https://github.com/user-attachments/assets/b50b5b6f-3295-4ec4-b9a7-cd8a2585e7ad" />
-<img width="1920" height="1080" alt="264876" src="https://github.com/user-attachments/assets/9b6a2a1e-4b68-440e-ab4e-df716638985a" />
-<img width="1920" height="1080" alt="264879" src="https://github.com/user-attachments/assets/075281e3-d080-480c-94dd-99be4a616fa4" />
-<img width="1920" height="1080" alt="264880" src="https://github.com/user-attachments/assets/cfe4135b-8a2b-47b2-a7fd-fc069b252196" />
-<img width="1920" height="1080" alt="264877" src="https://github.com/user-attachments/assets/4903648d-453a-4998-b2b0-481db78433a4" />
-<img width="1920" height="1080" alt="264878" src="https://github.com/user-attachments/assets/6e12c4ff-9606-40de-8e7a-60824b0a98a8" />
+### [⬇️ Descargar APK (58 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.21.0.apk)
 
 ## 🎮 Características
 
-- **44 vehículos:** tracto-mulas, volquetas, chivas, buses, bitrén, bomberos, mezclador, grúa y más
-- **4 mapas:** Cordillera Kodx, Nevados del Cóndor, Desierto Rojo y Selva del Sur
-- **293 misiones** de carga, pasajeros y oficios
+- **64 vehículos:** taxis, carros, camionetas, tracto-mulas, excavadoras, bulldozer, volquetas, chivas, buses, bitrén, bomberos, mezclador, grúa y más
+- **8 mapas:** Bogotá, Cordillera Kodx, Nevados del Cóndor, Desierto Rojo, Selva del Sur, Valle Minero Kodx, Ciudad Sabana y Cerros de la Sabana
+- **1515 misiones** de carga, pasajeros, oficios y maquinaria
 - **Manejo realista:** peso de la carga, daños, llantas pinchadas, caja automática o manual y freno de motor
-- **Personalización:** colores, dibujos, rines, luces de neón y accesorios
+- **4 conductores** con su especialidad
+- **Mundo vivo:** ríos, puentes, puentes peatonales, semáforos, fincas, clima que cambia solo y derrumbes
+- **Sonido real:** motores, pitos y golpes del tráiler grabados de verdad
+- **Más de 1000 personalizaciones:** rines, llantas, suspensión, capós, defensas, parrillas, faros, exostos, dibujos, pitos y luces de neón
 - **Gráficos ajustables:** calidad, FPS, sombras, espejos, tráfico y polvo
 
 ## 🆕 Novedades de esta versión
 
-- 24 vehículos nuevos
-- Misiones de bomberos, basura, gas, mezclador, perforador y grúa
-- Agua más real: las llantas dejan marca al pasar
-- Niveles de polvo, humo y tráfico
-- Música propia, que se puede desactivar
-- Pantallas de carga nuevas y más fluidas
+- **Nuevo mapa: Bogotá.** 12 × 12 km a escala reducida, con los nombres y el relieve reales: avenidas de doble calzada, barrios, laderas empinadas, trochas de páramo, ríos, canales, embalses y puentes
+- **Sitios de la ciudad:** Monserrate con su teleférico, Guadalupe, la Plaza de Bolívar, el aeropuerto con aviones que despegan y las torres del centro
+- **1000 misiones nuevas** en Bogotá, con trabajo para los 64 vehículos: fletes, carga pesada, pasajeros, oficios, maquinaria, taxis y carros
+- **Filtros en la lista de misiones** de Bogotá: por zona y por vehículo
+- **Neón corregido:** la luz ya no tapa las llantas y sigue la pendiente del piso
+- Los otros siete mapas y tu partida se conservan igual
 
 ## 📱 Requisitos
 
@@ -63,7 +59,7 @@ El juego no recopila datos y solo usa el permiso de vibración. Descárgalo úni
 
 SHA-256 del archivo:
 ```
-f0f689c05a691f04c4ee42431af70b68038f620e5c14f488cc37f51863fa10b3
+67c419552173ff93556a62c07f74ce5dc6875e66e194985a2865a436e6ac5674
 ```
 
 ## 🌐 Redes
