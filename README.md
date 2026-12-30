@@ -2,7 +2,7 @@
 
 **Simulador 3D de camiones, buses y carros para Android y Windows.** Conduce por montañas, trochas y vías dañadas, transporta carga pesada y recoge pasajeros en ocho mapas enormes. Ahora también excavas con maquinaria pesada. Sin internet y sin anuncios.
 
-### 📱 Android: [⬇️ Descargar APK (58 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.21.0.apk)
+### 📱 Android: [⬇️ Descargar APK (55.4 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.21.0.apk)
 
 ### 💻 Windows: [⬇️ Descargar instalador (157 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.21.0-Windows-instalador.exe)
 
