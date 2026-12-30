@@ -1,13 +1,12 @@
 # 🚛 Truck Simulator Kodx 1.21.0
 
-**Simulador 3D de camiones, buses y carros para Android.** Conduce por montañas, trochas y vías dañadas, transporta carga pesada y recoge pasajeros en ocho mapas enormes. Ahora también excavas con maquinaria pesada. Sin internet y sin anuncios.
+**Simulador 3D de camiones, buses y carros para Android y Windows.** Conduce por montañas, trochas y vías dañadas, transporta carga pesada y recoge pasajeros en ocho mapas enormes. Ahora también excavas con maquinaria pesada. Sin internet y sin anuncios.
 
-<img width="1920" height="1080" alt="266633" src="https://github.com/user-attachments/assets/7c07d63d-4ced-4e14-9365-f073e47e8ebe" />
-<img width="1920" height="1080" alt="266641" src="https://github.com/user-attachments/assets/08111e5d-58df-4a10-88b6-f1a9e5374478" />
-<img width="1024" height="500" alt="266594" src="https://github.com/user-attachments/assets/5c00c2d0-b12f-4738-aa67-3c621e2a2c44" />
+### 📱 Android: [⬇️ Descargar APK (58 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.21.0.apk)
 
+### 💻 Windows: [⬇️ Descargar instalador (157 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.21.0-Windows-instalador.exe)
 
-### [⬇️ Descargar APK (55,4 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.21.0.apk)
+¿Prefieres no instalar? [Versión portable para Windows (204 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.21.0-Windows-portable.zip)
 
 ## 🎮 Características
 
@@ -23,6 +22,7 @@
 
 ## 🆕 Novedades de esta versión
 
+- **Nueva versión para Windows:** teclado, ratón, control de Xbox o PlayStation y pantalla completa
 - **Nuevo mapa: Bogotá.** 12 × 12 km a escala reducida, con los nombres y el relieve reales: avenidas de doble calzada, barrios, laderas empinadas, trochas de páramo, ríos, canales, embalses y puentes
 - **Sitios de la ciudad:** Monserrate con su teleférico, Guadalupe, la Plaza de Bolívar, el aeropuerto con aviones que despegan y las torres del centro
 - **1000 misiones nuevas** en Bogotá, con trabajo para los 64 vehículos: fletes, carga pesada, pasajeros, oficios, maquinaria, taxis y carros
@@ -30,7 +30,7 @@
 - **Neón corregido:** la luz ya no tapa las llantas y sigue la pendiente del piso
 - Los otros siete mapas y tu partida se conservan igual
 
-## 📱 Requisitos
+## 📱 Requisitos en Android
 
 | | Mínimo | Recomendado |
 |---|---|---|
@@ -43,7 +43,16 @@
 
 La memoria, el espacio y la columna recomendada son una guía: el rendimiento cambia según el teléfono. Si va lento, usa la calidad **Rápida** y baja el tráfico en Ajustes.
 
-## 📥 Instalación
+## 💻 Requisitos en Windows
+
+- Windows 10 u 11 de 64 bits
+- 4 GB de RAM (mejor 8 GB) y 1 GB de espacio libre
+- Tarjeta de video con los controladores al día; con una dedicada puedes usar la calidad **Alta**
+- Teclado y ratón, o control de Xbox o PlayStation
+
+Son una guía: el rendimiento cambia según el computador. Si va lento, baja la calidad en Ajustes.
+
+## 📥 Instalación en Android
 
 1. Descarga el archivo APK.
 2. Ábrelo en tu celular y, si Android lo pide, permite instalar aplicaciones desde ese origen.
@@ -53,19 +62,33 @@ La memoria, el espacio y la columna recomendada son una guía: el rendimiento ca
 
 **¿No abre?** Actualiza *Android System WebView* desde Play Store e inténtalo de nuevo.
 
+## 📥 Instalación en Windows
+
+1. Descarga el instalador y ábrelo.
+2. Si sale «Windows protegió su PC», pulsa **Más información** y luego **Ejecutar de todas formas**. Aparece porque el programa no tiene firma digital.
+3. Al terminar, abre el juego desde el escritorio.
+
+Con la versión portable, descomprime el ZIP y abre `TruckSimulatorKodx.exe`.
+
+**Controles:** W A S D o flechas para conducir, C para cambiar la cámara, Esc para pausar, F11 para pantalla completa y **F1** para ver todas las teclas.
+
+La partida de Windows y la de Android son independientes.
+
 ## 🔒 Privacidad y seguridad
 
-El juego no recopila datos y solo usa el permiso de vibración. Descárgalo únicamente desde esta página.
+El juego no recopila datos y en Android solo usa el permiso de vibración. Descárgalo únicamente desde esta página.
 
-SHA-256 del archivo:
+SHA-256 de los archivos:
 ```
-67c419552173ff93556a62c07f74ce5dc6875e66e194985a2865a436e6ac5674
+APK        67c419552173ff93556a62c07f74ce5dc6875e66e194985a2865a436e6ac5674
+Instalador 66f381c2d0d4ee0c9ef0947efb33a0d4481d901eccc7d9cf96762a941c35d834
+Portable   d1b0d0c9cac367f7610a20ce9fc8fac6d99204377bc2f3c587e1d0bbfbff0ec3
 ```
 
 ## 🌐 Redes
 
 [Instagram](https://www.instagram.com/bryancortes26ofc) · [TikTok](https://www.tiktok.com/@bryancortes2001) · [YouTube](https://youtube.com/@tntprojects26) · [Facebook](https://www.facebook.com/share/1Cjz8T2J7K/) · [Mastodon](https://mast.lat/@tntprojects)
 
-¿Encontraste un error? Cuéntalo en [Issues](https://github.com/tntElite26/TruckSimulatorKodx/issues) con el modelo de tu celular y tu versión de Android.
+¿Encontraste un error? Cuéntalo en [Issues](https://github.com/tntElite26/TruckSimulatorKodx/issues) con el modelo de tu celular o computador y tu versión de Android o Windows.
 
 © 2026 Kodx. Todos los derechos reservados.
