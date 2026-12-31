@@ -1,4 +1,4 @@
-# 🚛 Truck Simulator Kodx 1.21.2
+# 🚛 Truck Simulator Kodx 1.21.4
 
 **Simulador 3D de camiones, buses y carros para Android y Windows.** Conduce por montañas, trochas y vías dañadas, transporta carga pesada y recoge pasajeros en ocho mapas enormes. Ahora también excavas con maquinaria pesada. Sin internet y sin anuncios.
 
@@ -9,11 +9,11 @@
 <img width="1024" height="500" alt="266738" src="https://github.com/user-attachments/assets/9fcb331a-6da7-4ec3-97dc-13ffc04d80d9" />
 
 
-### 📱 Android: [⬇️ Descargar APK (55.4 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.21.2.apk)
+### 📱 Android: [⬇️ Descargar APK (55.4 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.21.4.apk)
 
-### 💻 Windows: [⬇️ Descargar instalador (157 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.21.2-Windows-instalador.exe)
+### 💻 Windows: [⬇️ Descargar instalador (157 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.21.4-Windows-instalador.exe)
 
-¿Prefieres no instalar? [Versión portable para Windows (204 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.21.2-Windows-portable.zip)
+¿Prefieres no instalar? [Versión portable para Windows (204 MB)](https://github.com/tntElite26/TruckSimulatorKodx/releases/download/Apk/TruckSimulatorKodx-v1.21.4-Windows-portable.zip)
 
 ## 🎮 Características
 
